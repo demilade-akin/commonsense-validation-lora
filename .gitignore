@@ -226,3 +226,4 @@ __marimo__/
 .idea
 
 notebooks/*
+.DS_Store
